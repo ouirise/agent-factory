@@ -1,0 +1,11 @@
+# Allow all crawlers to access the site
+User-agent: *
+Allow: /
+
+# Disallow crawling of specific directories (optional)
+Disallow: /admin
+Disallow: /api
+Disallow: /.git
+
+# Sitemap location (if you have one)
+Sitemap: http://localhost:3000/sitemap.xml
